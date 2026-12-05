@@ -1,0 +1,63 @@
+---
+import Base from '../layouts/Base.astro';
+import Section from '../components/Section.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import DeployLog from '../components/DeployLog.astro';
+import { profile } from '../data/profile';
+import { projects } from '../data/projects';
+import { experience } from '../data/experience';
+
+const contacts = [
+  { label: 'Email', href: `mailto:${profile.email}` },
+  { label: 'LinkedIn', href: profile.linkedin },
+  { label: 'GitHub', href: profile.github },
+];
+---
+<Base
+  title={`${profile.name}, ${profile.role}`}
+  description={`${profile.name}: projects, experience and contact details of a ${profile.role} in ${profile.location}.`}
+>
+  <header>
+    <p class="status"><span class="dot" aria-hidden="true"></span>All systems operational</p>
+    <h1>{profile.name}</h1>
+    <p class="role">{profile.role} in {profile.location}</p>
+    <ul class="contacts">{contacts.map((c) => <li><a href={c.href}>{c.label}</a></li>)}</ul>
+  </header>
+
+  <main>
+    <Section id="about" title="about">
+      {profile.about.map((p) => <p>{p}</p>)}
+    </Section>
+
+    <Section id="projects" theme="services" title="projects">
+      <ul class="services">{projects.map((p) => <ProjectCard project={p} />)}</ul>
+    </Section>
+
+    <Section id="experience" theme="deploy history" title="experience">
+      <DeployLog roles={experience} />
+    </Section>
+
+    <Section id="community" title="community">
+      <ul class="plain">
+        <li>Organized more than 100 meetups.</li>
+        <li>Keynote speaker at tech conferences, and a guest on TV programs about futurism.</li>
+        <li>Young Futurists, from member to president (2013–2018).</li>
+        <li>Supervisory board member of the Futurists Association in Istanbul (2018–2020).</li>
+      </ul>
+    </Section>
+
+    <Section id="research" title="research and education">
+      <ul class="plain">
+        <li>Publication: <cite>Towards Continuous Authentication on Mobile Phones using Deep Learning Models</cite></li>
+        <li>MSc in Computer Engineering, Galatasaray University (2016–2019)</li>
+        <li>BSc in Computer Engineering, Galatasaray University (2011–2016)</li>
+        <li>Erasmus in Computer Science, Grenoble INP (2014–2015)</li>
+      </ul>
+    </Section>
+  </main>
+
+  <footer>
+    <p>I speak {profile.languages.join(', ')}.</p>
+    <ul class="contacts">{contacts.map((c) => <li><a href={c.href}>{c.label}</a></li>)}</ul>
+  </footer>
+</Base>

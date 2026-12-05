@@ -1,0 +1,18 @@
+---
+import type { Role } from '../data/experience';
+
+interface Props {
+  roles: Role[];
+}
+const { roles } = Astro.props;
+---
+<ol class="log">
+  {roles.map((r) => (
+    <li class="deploy" data-confidential={r.confidential}>
+      <p class="when">{r.when}</p>
+      <h3>{r.title} <span class="at">@ {r.company}</span></h3>
+      {r.highlights && <ul class="notes">{r.highlights.map((h) => <li>{h}</li>)}</ul>}
+      {r.tags && <ul class="tags" aria-label="Stack">{r.tags.map((t) => <li>{t}</li>)}</ul>}
+    </li>
+  ))}
+</ol>
