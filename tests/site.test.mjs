@@ -40,3 +40,9 @@ test('no scripts or third-party assets', () => {
   assert.ok(html, 'site is built');
   assert.doesNotMatch(html, /<script|@import|<(img|iframe|source)[^>]+src="https?:|<link[^>]+rel="(stylesheet|preconnect|preload)"[^>]+href="https?:/i);
 });
+
+test('about text says nothing about the current stack', () => {
+  const about = html.match(/<section id="about"[\s\S]*?<\/section>/)?.[0];
+  assert.ok(about, 'about section exists');
+  assert.doesNotMatch(about, /\bI(’m| am)? ?(currently )?work(ing)? (on|with)\b/);
+});
