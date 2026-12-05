@@ -45,7 +45,7 @@ Visual direction: of three mockups (editorial, status page, sidebar), Hasan pick
 One page, top to bottom:
 
 1. **Header:** status badge ("All systems operational"), name, "Senior Site Reliability Engineer · Barcelona", email, LinkedIn and GitHub links.
-2. **About:** two or three plain sentences: data platforms and reliability, community building, interests (volleyball, piano, video games, futurism). Rewritten from the LinkedIn summary without its marketing tone.
+2. **About:** two or three plain sentences: data platforms and reliability, community building, interests (volleyball, piano, learning guitar, video games, futurism). Rewritten from the LinkedIn summary without its marketing tone.
 3. **Services (projects):** one card each with a one-line description, tech, and links.
    - BrewNotifier: Swift. Repo `volaka/macos-homebrew-plugin`, docs `/macos-homebrew-plugin/`, `brew install volaka/tap/brewnotifier`.
    - Notekeeper: Tauri, React, TipTap. Repo `volaka/notekeeper`, docs `/notekeeper/`, `brew install volaka/tap/notekeeper`.
@@ -61,7 +61,7 @@ One page, top to bottom:
    - 2015–2016: Software Research Engineer, Cardtek Group
 5. **Community:** 100+ meetups, keynotes, TV appearances on futurism, Young Futurists (member to president, 2013–2018), Futurists Association supervisory board (2018–2020).
 6. **Research and education:** publication "Towards Continuous Authentication on Mobile Phones using Deep Learning Models"; MSc (2016–2019) and BSc (2011–2016) in Computer Engineering, Galatasaray University; Erasmus at Grenoble INP (2014–2015).
-7. **Footer:** spoken languages (Turkish native, English and French professional, Spanish elementary) and the contact links again.
+7. **Footer:** spoken languages (Turkish native, English professional, French and Spanish conversational) and the contact links again.
 
 Source of truth where documents disagree: the LinkedIn export (newer than the CV).
 

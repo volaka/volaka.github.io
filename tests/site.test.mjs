@@ -46,3 +46,9 @@ test('about text says nothing about the current stack', () => {
   assert.ok(about, 'about section exists');
   assert.doesNotMatch(about, /\bI(’m| am)? ?(currently )?work(ing)? (on|with)\b/);
 });
+
+test('shows current languages and instruments', () => {
+  assert.ok(html.includes('French (conversational)'));
+  assert.ok(html.includes('Spanish (conversational)'));
+  assert.match(html, /learning (to play )?(the )?guitar/);
+});
