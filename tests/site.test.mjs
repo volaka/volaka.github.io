@@ -30,7 +30,7 @@ test('confidential role has no detail', () => {
 });
 
 test('links project docs without shadowing them', () => {
-  for (const p of ['macos-homebrew-plugin', 'notekeeper']) {
+  for (const p of ['macos-homebrew-plugin', 'notekeeper', 'macos-stats-utility']) {
     assert.ok(html.includes(`href="/${p}/"`), p);
     assert.ok(!existsSync(`dist/${p}`));
   }

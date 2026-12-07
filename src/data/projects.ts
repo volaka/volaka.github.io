@@ -26,8 +26,10 @@ export const projects: Project[] = [
   },
   {
     name: 'MenuStats',
-    description: 'CPU, memory, network and battery stats in a small macOS menu bar panel.',
-    tech: ['Swift'],
+    description: 'Live CPU, GPU, memory, disk and network stats in the macOS menu bar, each with its own graph popup.',
+    tech: ['Swift', 'SwiftUI', 'SQLite'],
     repo: 'https://github.com/volaka/macos-stats-utility',
+    docs: '/macos-stats-utility/',
+    install: 'brew install volaka/tap/menustats',
   },
 ];
